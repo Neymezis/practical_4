@@ -23,6 +23,10 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 
+    const savedCart = localStorage.getItem("cart");
+    if (savedCart) {
+        cart = JSON.parse(savedCart);
+    }
     renderCart();
 });
 
@@ -107,6 +111,7 @@ function pay() {
 }
 
 function renderCart() {
+    localStorage.setItem("cart", JSON.stringify(cart)); 
     const container = document.getElementById('cart-container');
     if (cart.length === 0) {
         container.innerHTML = '<p>Корзина пуста</p>';
