@@ -1,0 +1,49 @@
+body {
+    background-color: RGB(239, 225, 190);
+}   
+
+
+
+.menu {
+    list-style-type: none;
+    a {
+    color: RGB(128,0,32);
+    font-size:large;
+    font-weight: bold; 
+}
+}   
+
+.heading {
+    color:black;
+    font-size:18px;
+    font-weight:400;
+    background-color: RGB(180, 130, 40);
+}
+
+
+.descShort {
+    Color:RGB(45, 80, 60);
+    font-size:14px;
+    font-style: italic;
+    line-height:16px;
+
+}
+
+.descDetail {
+    Color:RGB(45, 80, 60);
+    font-size:16px;
+    font-weight: 400;
+    line-height:24px;
+    text-align:left;
+}
+
+.feature {
+    p {
+         color:RGB(75, 0, 130);
+         font-size: 16px;
+         font-weight: 600;
+         line-height: 20px;
+    }
+   
+    list-style-image: url("images/none-272336218.jpg");
+}

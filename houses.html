@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang = "ru">
+    <head>
+        <meta charset = "UTF-8">
+        <title>Список Великих домов</title>
+        <link rel="stylesheet" type="text/css" href="style.css"> 
+    </head>
+    <body>
+       <ul class="menu">
+            <li><a href="index.html">Главная страница</a></li>
+            <li> <a href ="houses.html">Великие дома</a></li>
+        </ul>
+        <hr>
+        <center><h1>Список Великих домов Вестероса</h1></center>
+        <div class="filter">
+            <p>Фильтр по домам:</p>
+             <label><input type="radio" name="house" value="all" checked> Все дома</label>
+             <label><input type="radio" name="house" value="south"> Южные дома</label>
+             <label><input type="radio" name="house" value="north"> Северные дома</label>
+        </div>
+            <div class="house" data-knights="8000" data-category="south">
+                <img src="images/таргариены.svg" alt="Герб Таргариенов" width="250" height="250">
+                <br>
+                <h3><a href = "targarians.html">Дом Таргариенов</a></h3 >
+                <button class="add-to-cart" data-id="1">Добавить в корзину</button>
+                <p></p>
+                </div>
+            <div class="house" data-knights="10000" data-category="north">
+                <img src="images/старки.svg" alt="Герб Старков" width="250" height="250">
+                <br>
+                <h3><a href = "starkes.html">Дом Старков</a></h3>
+                <button class="add-to-cart" data-id="2">Добавить в корзину</button>
+                <p></p>
+            </div>
+            <div class="house" data-knights="40000" data-category="south"> 
+                <img src="images/баратеоны.svg" alt="Герб Баратеонов" width="250" height="250">
+                <br>
+                <h3><a href = "baratheons.html">Дом Баратеонов</a></h3>
+                <button class="add-to-cart" data-id="3">Добавить в корзину</button>
+                <p></p>
+            </div>
+            <div class="house" data-knights="20000" data-category="south">
+                <img src="images/ланнистеры.svg" alt="Герб Ланнистеров" width="250" height="250">
+                <br>
+                <h3><a href = "lanisters.html">Дом Ланнистеров</a></h3>
+                <button class="add-to-cart" data-id="4">Добавить в корзину</button>
+                <p></p>
+            </div>
+            <hr>
+            <h2>Корзина</h2>
+            <div id="cart-container"></div>
+
+            <hr>
+        <p><small>&copy; 2026 Список Великих домов Вестероса. Все права защищены.</small></p>
+        <script src="script.js"></script>
+    </body>
+</html>
